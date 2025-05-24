@@ -4,6 +4,8 @@ from mail import mail
 from fastapi.middleware.cors import CORSMiddleware
 import logging
 
+import utils.transport
+import utils.session
 logging.basicConfig(
     level=logging.INFO,  # Or DEBUG to see even more details
     format="%(asctime)s - %(name)s - %(levelname)s - %(message)s"
